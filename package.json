@@ -1,0 +1,23 @@
+{
+  "name": "monoranks-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a typed Node client for the MonoRanks API.",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "api.d.ts"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "types": "npx -y openapi-typescript@7 https://app.monoranks.com/api/v1/openapi.json -o api.d.ts"
+  }
+}
